@@ -1,0 +1,93 @@
+.bom-viewer {
+  margin-bottom: 1.5rem;
+}
+
+.bom-viewer .viewer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.total-cost {
+  padding: 0.5rem 1rem;
+  background: rgba(0, 255, 0, 0.1);
+  border: 1px solid #00ff00;
+  border-radius: 4px;
+  color: #00ff00;
+  font-weight: bold;
+}
+
+.bom-table-container {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid #00ff0050;
+  border-radius: 8px;
+  overflow: auto;
+}
+
+.bom-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bom-table thead {
+  background: rgba(0, 255, 0, 0.1);
+  position: sticky;
+  top: 0;
+}
+
+.bom-table th {
+  padding: 0.75rem;
+  text-align: left;
+  color: #00ff00;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-bottom: 2px solid #00ff00;
+}
+
+.bom-table td {
+  padding: 0.75rem;
+  color: #e0e0e0;
+  font-size: 0.85rem;
+  border-bottom: 1px solid #00ff0020;
+}
+
+.bom-table tbody tr:hover {
+  background: rgba(0, 255, 0, 0.05);
+}
+
+.ref-cell {
+  font-weight: bold;
+  color: #00ff00;
+}
+
+.footprint-cell {
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+
+.part-cell {
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+}
+
+.cost-cell {
+  font-weight: bold;
+  color: #00ff00;
+}
+
+.vendor-link {
+  color: #00ff00;
+  text-decoration: none;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #00ff00;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  transition: all 0.2s;
+  display: inline-block;
+}
+
+.vendor-link:hover {
+  background: rgba(0, 255, 0, 0.2);
+}

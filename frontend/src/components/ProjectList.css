@@ -1,0 +1,60 @@
+.project-list {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #00ff0030;
+}
+
+.project-list h3 {
+  color: #00ff00;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.projects-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.project-item {
+  padding: 0.75rem;
+  background: rgba(0, 255, 0, 0.05);
+  border: 1px solid rgba(0, 255, 0, 0.2);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.project-item:hover {
+  background: rgba(0, 255, 0, 0.1);
+  border-color: #00ff00;
+}
+
+.project-item.active {
+  background: rgba(0, 255, 0, 0.2);
+  border-color: #00ff00;
+}
+
+.project-title {
+  color: #e0e0e0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.project-date {
+  color: #888;
+  font-size: 0.75rem;
+}
+
+.project-status {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  color: #00ff00;
+  font-size: 1rem;
+}

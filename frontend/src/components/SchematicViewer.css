@@ -1,0 +1,70 @@
+.schematic-viewer {
+  margin-bottom: 1.5rem;
+}
+
+.viewer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.viewer-header h2 {
+  color: #00ff00;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.toggle-btn {
+  padding: 0.5rem 1rem;
+  background: rgba(0, 255, 0, 0.1);
+  border: 1px solid #00ff00;
+  border-radius: 4px;
+  color: #00ff00;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.toggle-btn:hover {
+  background: rgba(0, 255, 0, 0.2);
+}
+
+.schematic-canvas {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid #00ff0050;
+  border-radius: 8px;
+  padding: 1rem;
+  overflow: auto;
+  max-height: 500px;
+}
+
+.svg-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.svg-container svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.netlist-view {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid #00ff0050;
+  border-radius: 8px;
+  padding: 1.5rem;
+  overflow: auto;
+  max-height: 500px;
+}
+
+.netlist-code {
+  color: #00ff00;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+  white-space: pre-wrap;
+}
