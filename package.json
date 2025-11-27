@@ -1,0 +1,32 @@
+{
+  "name": "circuit-smith-ai",
+  "version": "0.1.0",
+  "description": "CircuitSmith AI - Turn sketches into working circuits",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "cd backend && npm start",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "test": "echo 'Tests coming soon'",
+    "clean": "rm -rf backend/node_modules frontend/node_modules"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nahomth15-del/CircuitSmith-AI.git"
+  },
+  "keywords": [
+    "circuit",
+    "ai",
+    "electronics",
+    "schematic",
+    "simulation",
+    "pcb",
+    "hackathon"
+  ],
+  "author": "Nahom Hailemariam",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

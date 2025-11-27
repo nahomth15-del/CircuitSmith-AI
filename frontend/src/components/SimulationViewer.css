@@ -1,0 +1,56 @@
+.simulation-viewer {
+  margin-bottom: 1.5rem;
+}
+
+.waveform-container {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid #00ff0050;
+  border-radius: 8px;
+  padding: 1rem;
+  overflow: auto;
+  margin-bottom: 1rem;
+}
+
+.waveform-canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: #0a0a0a;
+  border-radius: 4px;
+}
+
+.simulation-summary {
+  background: rgba(0, 255, 0, 0.05);
+  border: 1px solid rgba(0, 255, 0, 0.3);
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.simulation-summary.fail {
+  background: rgba(255, 0, 0, 0.05);
+  border-color: rgba(255, 0, 0, 0.3);
+}
+
+.summary-badge {
+  padding: 0.5rem 1rem;
+  background: #00ff00;
+  color: #0a0a0a;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.simulation-summary.fail .summary-badge {
+  background: #ff0000;
+  color: #fff;
+}
+
+.simulation-summary p {
+  margin: 0;
+  color: #e0e0e0;
+  line-height: 1.5;
+}
